@@ -1,0 +1,3 @@
+[2026-03-08 10:58:54] Type: Both, FirstProbability: 1, SecondProbability: 1, Result: 1
+[2026-03-08 11:04:38] Type: Both, FirstProbability: 1, SecondProbability: 1, Result: 1
+[2026-03-08 11:12:05] Type: Both, FirstProbability: 1, SecondProbability: 1, Result: 1
