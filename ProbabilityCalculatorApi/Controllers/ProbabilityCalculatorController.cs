@@ -20,7 +20,7 @@ namespace ProbabilityCalculator.Controllers
 
         [HttpPost]
         [Route("")]
-        public IActionResult Calculate([FromBody] ProbabilityChecker request)
+        public IActionResult Calculate(ProbabilityChecker request)
         {
             try
             {
