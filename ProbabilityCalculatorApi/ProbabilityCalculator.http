@@ -1,6 +1,0 @@
-@ProbabilityCalculator_HostAddress = http://localhost:5174
-
-GET {{ProbabilityCalculator_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
