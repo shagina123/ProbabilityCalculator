@@ -1,4 +1,5 @@
 ﻿using System.Text;
+using Microsoft.Extensions.Configuration;
 
 public class LogService : ILogService
 {
@@ -6,7 +7,7 @@ public class LogService : ILogService
 
     public LogService(IConfiguration configuration)
     {
-        _filePath = (configuration.GetSection("Configuration:LogSettings:LogFilePath"))+"logs.txt";
+        _filePath = configuration["LogSettings:LogFilePath"] + "probabilitylog.txt";
     }
 
     public void LogProbability(decimal first, decimal second, string type, decimal result)
@@ -17,8 +18,8 @@ public class LogService : ILogService
             $"[{DateTime.UtcNow:yyyy-MM-dd HH:mm:ss}] " +
             $"Type: {type}, " +
             $"FirstProbability: {first}, " +
-            $"SecondProbability: {second}, " +
-            $"Result: {result}"
+        $"SecondProbability: {second}, " +
+            $"Result: {result}" + _filePath
         );
 
         File.AppendAllText(_filePath, logLine.ToString());
